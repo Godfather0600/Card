@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assingment</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0%;
+        padding: 10px;
+        background-color: #333;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+      .card {
+        max-width: 400px;
+        background: rgba(255, 255, 255, 0.95);
+        padding: 2rem;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px #ddd;
+      }
+      h3 {
+        color: #222;
+      }
+      p {
+        color: #333;
+      }
+
+      button {
+        margin-top: 20px;
+        margin-bottom: 12px;
+        text-align: center;
+      }
+
+      .btn {
+        font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+        font-weight: 600;
+        font-size: 1rem;
+        padding: 0.75em 1.5em;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        letter-spacing: 0.5px;
+        margin: 0 10px;
+        user-select: none;
+        margin-bottom: 10px;
+      }
+
+      .btn.primary {
+        background-color: #ffc727;
+        color: #222;
+        box-shadow: 0 4px 12px rgba(255, 199, 39, 0.4);
+      }
+
+      .btn.primary:hover {
+        background-color: #ffb400;
+        box-shadow: 0 6px 16px rgba(255, 180, 0, 0.5);
+        transform: translateY(-2px);
+      }
+
+      .btn.secondary {
+        background-color: transparent;
+        color: #ffc727;
+        border: 2px solid #ffc727;
+      }
+
+      .btn.secondary:hover {
+        background-color: #fff8e1;
+        color: #222;
+        border-color: #ffb400;
+        transform: translateY(-2px);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="card">
+      <img
+        src="/images/pexels-oandremoura-2562992.jpg"
+        style="width: 95%; height: 45%; margin-left: 10px; border-radius: 8px"
+      />
+      <h3>Man Essientials</h3>
+      <p>Comming Soon</p>
+      <button class="btn primary">Buy Now</button>
+      <button class="btn secondary">Add to cart</button>
+    </div>
+  </body>
+</html>
